@@ -1,0 +1,8 @@
+.o_menu_systray {
+  > .o-mail-DiscussSystray-class {
+    &:hover,
+    &.show {
+      background-color: transparent;
+    }
+  }
+}
